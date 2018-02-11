@@ -1,0 +1,2 @@
+Welcome to the FitFriend wiki!
+This app is intended to motivate and enable people to exercise with anyone they wish. As it is the subject of a hackathon it is not without some limitations, but for the time constraints involved we are quite happy with its progress and may very well continue this project after the Hackathon's deadline.
